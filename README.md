@@ -181,3 +181,9 @@ of the file it wrote.
 ./test.sh                  # tests only
 ./build.sh --no-install    # tests and build, no install
 ```
+
+## License
+
+[MIT](LICENSE). The battery limit uses [bclm](https://github.com/zackelia/bclm),
+which is also MIT licensed and installed separately with Homebrew, not included
+here.
